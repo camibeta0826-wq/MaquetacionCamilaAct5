@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Spiderman Brand New Day</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#a83a3a;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+td{
+border:5px solid #061d69;
+padding:15px;
+vertical-align:top;
+}
+
+/* HEADER */
+.header{
+background:#032f6d;
+color:white;
+font-size:32px;
+text-align:center;
+padding:30px;
+}
+
+/* MENU */
+.menu{
+background:#2c5282;
+color:white;
+width:200px;
+}
+
+.menu a{
+display:block;
+color:white;
+text-decoration:none;
+padding:10px;
+margin:5px 0;
+background:#3b6aa0;
+border-radius:5px;
+}
+
+.menu a:hover{
+background:#1f3a5f;
+}
+
+/* BANNER */
+.banner img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:8px;
+}
+
+/* GALERIA */
+.galeria{
+display:flex;
+gap:10px;
+}
+
+.galeria img{
+width:50%;
+border-radius:6px;
+}
+
+/* PUBLICIDAD */
+.publicidad img{
+width:100%;
+border-radius:6px;
+}
+
+/* CONTENIDO */
+.contenido{
+background:white;
+color:black;
+}
+
+/* VIDEO */
+.video iframe{
+width:100%;
+height:250px;
+border-radius:8px;
+}
+
+/* NOTICIAS */
+.noticias{
+display:flex;
+gap:10px;
+}
+
+.noticia{
+background:#fff3cd;
+padding:10px;
+border-radius:8px;
+width:100%;
+text-align:center;
+}
+
+.noticia a{
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+
+/* FOOTER */
+.footer{
+background:#1f3a5f;
+color:white;
+text-align:center;
+font-size:14px;
+padding:20px;
+}
+
+h2{
+margin-top:0;
+}
+</style>
+</head>
+
+<body>
+
+<table>
+
+<!-- HEADER -->
+<tr>
+<td colspan="5" class="header">SPIDERMAN BRAND NEW DAY</td>
+</tr>
+
+<!-- MENU + BANNER -->
+<tr>
+<td rowspan="4" class="menu">
+<a href="#">Inicio</a>
+<a href="#">Personajes</a>
+<a href="#">Películas</a>
+<a href="#">Contacto</a>
+</td>
+
+<td colspan="4" class="banner">
+<img src="img/banner.jpg" alt="Banner">
+</td>
+</tr>
+
+<!-- GALERIA + PUBLICIDAD -->
+<tr>
+<td colspan="2">
+<div class="galeria">
+<img src="img/foto2.jpg">
+<img src="img/foto1.jpg">
+</div>
+</td>
+
+<td class="publicidad">
+<img src="img/anuncio1.jpg" alt="Anuncio">
+</td>
+
+<td class="publicidad">
+<img src="img/anuncio2.avif" alt="Anuncio">
+</td>
+</tr>
+
+<!-- CONTENIDO + VIDEO -->
+<tr>
+<td colspan="2" class="contenido">
+<h2>Contenido principal</h2>
+<p>
+Spider-Man es uno de los héroes más icónicos de Marvel. En "Brand New Day",
+vemos una nueva etapa en su vida con nuevos retos, enemigos y decisiones importantes.
+</p>
+</td>
+
+<td colspan="2" class="video">
+<iframe width="300" height="200"
+      src="https://youtu.be/Pw1X-57Ms-8?si=KlkNy0C2xlpKF25L"
+      frameborder="0" allowfullscreen
+></iframe>
+</td>
+</tr>
+
+<!-- NOTICIAS -->
+<tr>
+<td colspan="4">
+<div class="noticias">
+
+<div class="noticia">
+<a href="#">Nueva película confirmada</a>
+<p>Spider-Man regresa en 2026.</p>
+</div>
+
+<div class="noticia">
+<a href="#">Nuevo villano</a>
+<p>Un enemigo inesperado aparece.</p>
+</div>
+
+<div class="noticia">
+<a href="#">Trailer oficial</a>
+<p>Mira el avance aquí.</p>
+</div>
+
+<div class="noticia">
+<a href="https://www.marvel.com" target="_blank">Nueva película confirmada</a>
+<p>Spider-Man regresa en 2026.</p>
+</div>
+
+</div>
+</td>
+</tr>
+
+<!-- FOOTER -->
+<tr>
+<td colspan="5" class="footer">
+© 2026 Spider-Man Fan Page Camila 3B
+</td>
+</tr>
+
+</table>
+
+</body>
+</html>
